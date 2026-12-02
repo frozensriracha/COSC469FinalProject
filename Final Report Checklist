@@ -1,0 +1,51 @@
+Final Report Checklist
+
+### Minimal Full-Points Checklist
+
+## Introduction & Motivation *(10 pts)*
+
+* [ ] Defines the research problem
+* [ ] Explains the significance of the research problem
+* [ ] States project objectives or research questions
+
+## Background & Related Work *(15 pts)*
+
+* [ ] Provides relevant background for the research problem
+* [ ] Reviews existing research and explains how this project relates to or differs from it
+* [ ] Cites at least 6 papers (more than 5):
+* [ ] Paper 1
+* [ ] Paper 2
+* [ ] Paper 3
+* [ ] Paper 4
+* [ ] Paper 5
+* [ ] Paper 6
+
+## Technical Approach & Methodology *(25 pts)*
+
+* [ ] Describes the proposed approach / system design / implementation / experimental methodology
+* [ ] Includes sufficient technical details to evaluate and/or replicate the study
+* [ ] Justifies key design and methodological decisions
+
+## Pilot Results & Evaluation *(25 pts)*
+
+* [ ] Presents results supported by experiments, data, or evidence
+* [ ] Includes informative tables, graphs, or diagrams
+* [ ] Analyzes the findings
+* [ ] Evaluates whether project objectives from the proposal and progress reports were achieved
+* [ ] *(If data is insufficient)* Clearly states the data limitation and runs the planned analysis anyway to show how it works and how to interpret it
+
+## Discussion, Limitations & Conclusion *(15 pts)*
+
+* [ ] Critically discusses results, challenges, and potential improvements
+* [ ] Interprets findings thoughtfully (framed as a pilot study if applicable)
+* [ ] States class-project-related limitations (e.g., participant recruitment)
+* [ ] States fundamental limitations that would still exist with more time and funds
+* [ ] Includes a conclusion
+
+## Appendix & Overall Quality *(10 pts)*
+
+* [ ] Formatted and written in USENIX workshop/conference paper style (matching course readings)
+* [ ] Includes study protocol / survey text as an appendix
+* [ ] Report is well-organized, clearly written, and professionally formatted
+* [ ] References are properly cited
+* [ ] Separate file attached with source code (`.zip`) or prompts (plain text)
